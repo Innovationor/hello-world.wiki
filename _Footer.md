@@ -1,1 +1,1 @@
-This is a beginnin for you.
+This is a beginning for you.
