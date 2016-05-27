@@ -1,1 +1,2 @@
 Welcome to the hello-world wiki!
+![No](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjK9pTxqPnMAhWDm5QKHRayA6QQjRwIBw&url=http%3A%2F%2Flifetitudes.com%2Flife-hello%2F&psig=AFQjCNFK9Hb0D5UKC6398Qldw2VbA3uWrw&ust=1464406336208967)
